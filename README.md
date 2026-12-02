@@ -21,6 +21,7 @@ A CNN is a type of deep learning neural network composed of layers, or functiona
 ## Timeline
 
 | Time | Objectives|
+| -------- | -------- |
 | 11/22-11/28 | 1. Schedule a meeting with Luca to check\n 2. Look for tutorials of building CNN |
 | 11/29-12/5 | 1. Draft the pseudocode of CNN\n 2. Program CNN\n 3. The program should be tested at least once by the end of this week |
 | 12/6-12/12 | 1.If the program is not finalized, finalize the program\n 2. Analyze the result\n 3. Start to work on the slide deck\n |
