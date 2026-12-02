@@ -14,7 +14,16 @@ The table below summarizes how many images, or input data, each category has.
 | Total | 225 | 338 | 187 | 260 | 1010 |
 
 
-# Comments of Mathematical Use in the Project:
+## Comments of Mathematical Use in the Project
 This project builds a convolution neural network (CNN) that serves as a classifier which decides whether the given CT-scan image belongs to a person with diseases and if the scan shows abnormalities, the CNN also determines which subcategory of lung cancer this patient has. 
 A CNN is a type of deep learning neural network composed of layers, or functional units, each incorporated with 3 features: convolution, nonlinear activation function, and pooling. The input data for CNN are images. Before passing down to CNN, every input image is discretized from a 2D image to a m by m matrix M. Then, inside CNN, convolution takes place to calculate the weighted sum and find the feature map. In convolution, we define a multidimensional vector called kernel as a k by k matrix (K)  (we defined the size but k < the size of M). The kernel serves as the filter to detect and preserve the useful information in the original image. For every submatrix m in M that is k by k, we multiply every element in m to its corresponding element in K. After all elements in m and K have been multiplied, we sum up the product of each pair of corresponding elements in m and K and summarize all the weighted sum as an output matrix called feature map. The feature map is passed down to a non-linear activation function ReLU to remove potential negative values in the cells in terms of the prevention of vanishing gradients. Then, a max pooling function that reports the maximum value among a rectangular neighborhood takes the processed feature maps as inputs and outputs the maximized feature matrix. This step serves as denoising and dimension reduction.
+
+## Timeline
+
+| Time | Objectives|
+| 11/22-11/28 | 1. Schedule a meeting with Luca to check\n 2. Look for tutorials of building CNN |
+| 11/29-12/5 | 1. Draft the pseudocode of CNN\n 2. Program CNN\n 3. The program should be tested at least once by the end of this week |
+| 12/6-12/12 | 1.If the program is not finalized, finalize the program\n 2. Analyze the result\n 3. Start to work on the slide deck\n |
+| 12/13-12/19 | 1. Finalize the slides\n 2.Prepare for the recorded video |
+| 12/20-12/22 | 1. Record the video\n 2. Submit the video and final slide deck on Moodle |
 
