@@ -19,11 +19,9 @@ from torchvision import transforms
 from sklearn.model_selection import train_test_split
 from sklearn.metrics import (accuracy_score, classification_report, confusion_matrix, ConfusionMatrixDisplay)
 
-
 # ============================================================
-# 1. CONFIGURATION
+# Constant Params
 # ============================================================
-
 SEED = 42
 
 IMAGE_SIZE = 224
@@ -52,7 +50,7 @@ print("Using device:", device)
 
 
 # ============================================================
-# 2. LOAD DATASET
+# Load Data and Data Preprocessing
 # ============================================================
 
 df = pd.read_csv(CSV_PATH)
