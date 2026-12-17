@@ -5,11 +5,13 @@ from PIL import Image
 # ==================================================================================
 # Discretization: Extracting x and y for train, test, and valid
 # ==================================================================================
-INPUT_PATHS = ["Data/train", "Data/test", "Data/valid"]
-
+INPUT_PATHS = ["all_data/train", "all_data/test", "all_data/valid"]
+IMAGE_EXTS = {".png"}
 
 def discretize_x(input_path):
-    x = np.array()
+    """ Converts 
+    """
+    x = np.array([])
     paths = Path(input_path).glob("*.png")
     scale = 255.0
 
@@ -19,7 +21,29 @@ def discretize_x(input_path):
     return x
 
 def label_y(input_path):
-    pass
+    """
+    """
+    root = Path(input_path).resolve()
+    output_label = np.array([])
+
+    if not root.is_dir():
+        summary.append(f"{input_path}: MISSING ({root})")
+        continue
+
+    all_files = [p for p in root.rglob("*") if p.is_file() and output_dir not in p.parents]
+    images = sorted(p for p in all_files if p.suffix.lower() in IMAGE_EXTS)
+
+    for idx, img_path in enumerate(images, start=1):
+        print(idx, img_path)
+
+# Assigning discretized x
+# x_train = discretize_x(INPUT_PATHS[0])
+# x_test = discretize_x(INPUT_PATHS[1])
+# x_valid = discretize_x(INPUT_PATHS[2])
+
+y_train = label_y(INPUT_PATHS[0])
+# y_test = label_y(INPUT_PATHS[1])
+# y_valid = label_y(INPUT_PATHS[2])
 
 # ==================================================================================
 # CNN Construction

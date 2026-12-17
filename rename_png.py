@@ -4,6 +4,7 @@ from pathlib import Path
 INPUT_PATHS = ["Data/train", "Data/test", "Data/valid"]
 IMAGE_EXTS = {".png"}
 DRY_RUN = False
+OUTPUT_DIR = ["all_data/train", "all_data/test", "all_data/valid"]
 
 data_dir = Path("Data").resolve()
 if data_dir.is_dir():
